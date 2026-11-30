@@ -2,7 +2,7 @@
 title: "Teens Home on Break, Behind the Wheel: Whose Insurance Pays When a Georgia Teenager Gets Hurt?"
 date: 2026-11-30T14:00:00Z
 path: /2026/11/30/teen-drivers-holiday-break-wreck-whose-insurance-pays-georgia/
-draft: true
+draft: false
 categories:
   - child-injury-auto-accident
 tags:
