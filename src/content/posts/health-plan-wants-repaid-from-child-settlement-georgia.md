@@ -2,7 +2,7 @@
 title: "Your Health Plan Wants to Be Repaid From Your Child’s Settlement. What Happens Now?"
 date: 2026-12-02T14:00:00Z
 path: /2026/12/02/health-plan-wants-repaid-from-child-settlement-georgia/
-draft: true
+draft: false
 categories:
   - child-injury-settlements
   - child-injury-auto-accident
