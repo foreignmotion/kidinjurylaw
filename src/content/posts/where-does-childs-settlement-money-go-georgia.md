@@ -2,7 +2,7 @@
 title: "Where Does My Child’s Settlement Money Go?"
 date: 2026-12-07T14:00:00Z
 path: /2026/12/07/where-does-childs-settlement-money-go-georgia/
-draft: true
+draft: false
 categories:
   - child-injury-settlements
   - court-approved-minor-settlements
