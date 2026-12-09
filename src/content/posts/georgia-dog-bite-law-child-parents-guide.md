@@ -2,7 +2,7 @@
 title: "A Dog Bit My Child. What Does Georgia Law Require Us to Prove?"
 date: 2026-12-09T14:00:00Z
 path: /2026/12/09/georgia-dog-bite-law-child-parents-guide/
-draft: true
+draft: false
 categories:
   - child-dog-bite-injury
 tags:
