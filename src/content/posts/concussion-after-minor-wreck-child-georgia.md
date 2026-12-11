@@ -2,7 +2,7 @@
 title: "It Was Only a “Minor” Wreck. Why Is My Child Not Acting Right?"
 date: 2026-12-11T14:00:00Z
 path: /2026/12/11/concussion-after-minor-wreck-child-georgia/
-draft: true
+draft: false
 categories:
   - child-brain-injury
   - child-injury-auto-accident
