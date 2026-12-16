@@ -2,7 +2,7 @@
 title: "Your Child’s Hidden Insurance: Uninsured Motorist Coverage in Georgia"
 date: 2026-12-16T14:00:00Z
 path: /2026/12/16/uninsured-motorist-coverage-for-your-child-georgia/
-draft: true
+draft: false
 categories:
   - child-injury-auto-accident
   - child-injury-settlements
