@@ -2,7 +2,7 @@
 title: "Before You Wrap It: Button Batteries, Tiny Magnets, and the Gifts That Hurt Children"
 date: 2026-12-14T14:00:00Z
 path: /2026/12/14/button-batteries-magnets-dangerous-gifts-georgia/
-draft: true
+draft: false
 categories:
   - child-injury-product-liability-dangerous-toys
 tags:
