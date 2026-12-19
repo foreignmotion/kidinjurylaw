@@ -2,7 +2,7 @@
 title: "Cold Nights, Rental Homes, and Your Child: Carbon Monoxide and Heating Injuries in Georgia"
 date: 2026-12-18T14:00:00Z
 path: /2026/12/18/carbon-monoxide-space-heater-child-injury-rental-georgia/
-draft: true
+draft: false
 categories:
   - child-premises-liability-injury
   - child-burn-injury
